@@ -1,0 +1,613 @@
+{
+  "Abel Tesfaye": {
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "blue"
+    },
+    "description": "This character presents as male with a stylized, lean build. They have a medium-dark brown skin tone and dark hair styled in a tall, upright shape with shorter sides. The face is oval with a slightly squared jawline. The character wears large, yellow-tinted transparent goggles over their eyes and blue and pink headphones over their ears.",
+    "image_filename": "Abel Tesfaye_m_25_bla_blue_center_headphones_black.png"
+  },
+  "Amara Diop": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Purple",
+      "accessory": "headphones",
+      "primary_color": "orange"
+    },
+    "description": "The character is a stylized female with a slender, elongated neck, broad, angular shoulders, and a very narrow waist. She has medium-dark brown skin and an oval face with high cheekbones and a slightly pointed chin. Her hair is dark purple, styled in a voluminous, rounded shape behind her head. She has prominent arched eyebrows, large eyes with dark blue irises, and full lips. Pink pilot goggles with light blue lenses are worn pushed up onto her forehead, and pink headphones with white earcups cover her ears.",
+    "image_filename": "Amara Diop_f_25_his_orange_center_headphones_purple.png"
+  },
+  "Alistair Vaughan": {
+    "specs": {
+      "gender": "male",
+      "age": 65,
+      "age_bracket": "senior",
+      "ethnicity": "caucasian",
+      "hair_color": "White",
+      "accessory": "headphones",
+      "primary_color": "orange"
+    },
+    "description": "This person is an adult male with a sturdy build and fair skin. He has short, neatly styled white hair and a full, neatly trimmed white beard and mustache. His face is somewhat rectangular. He wears round yellow-framed glasses with yellow-tinted lenses and large blue and yellow over-ear headphones. He holds a turquoise clipboard with a pink top edge.",
+    "image_filename": "Alistair Vaughan_m_65_cau_orange_center_headphones_white.png"
+  },
+  "Amara Solis": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Purple",
+      "accessory": "headphones",
+      "primary_color": "purple"
+    },
+    "description": "The person has a slender build and a perceived female presentation. They have a warm medium brown skin tone. Their hair is dark purple, long and voluminous, styled with a distinct side part and a rounded shape at the top. They have an oval face shape, wear large, round, rose-tinted glasses with thin frames, and purple over-ear headphones.",
+    "image_filename": "Amara Solis_f_25_his_purple_center_headphones_purple.png"
+  },
+  "Andre Banks": {
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "blue"
+    },
+    "description": "This person is a stylized, broad-shouldered figure with a perceived male gender presentation. They have a medium-dark brown skin tone and dark blue hair, styled short on the sides with a prominent, swept-up pompadour on top. The face is oval with a defined jawline. They wear futuristic orange-tinted visor-style glasses with a white top frame, integrated with blue over-ear headphones. A wide, upturned smile is visible on their face.",
+    "image_filename": "Andre Banks_m_25_bla_blue_center_sunglasses_black.png"
+  },
+  "Arthur Mensah": {
+    "specs": {
+      "gender": "male",
+      "age": 40,
+      "age_bracket": "adult",
+      "ethnicity": "black",
+      "hair_color": "Pink",
+      "accessory": "headphones",
+      "primary_color": "teal"
+    },
+    "description": "This is a stylized male character with a rounded, stocky build and dark brown skin. He has a rounded face with full cheeks. His short hair is styled upwards in a rounded pompadour, featuring a gradient color blend of light pink, light blue, and light green. He has a dark brown, full beard and mustache. He wears large, round, clear-framed glasses and a white headset with earcups and a boom microphone extending to his mouth.",
+    "image_filename": "Arthur Mensah_m_40_bla_teal_center_headphones_pink.png"
+  },
+  "Bram van Dijk": {
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Red",
+      "accessory": "headphones",
+      "primary_color": "blue"
+    },
+    "description": "This stylized character has a masculine presentation and a broad, angular build. The skin tone is light peach. He has bright orange hair, short on the sides, styled into a prominent upright pompadour. He wears clear-framed rectangular glasses and blue and orange over-ear headphones with a microphone boom attached to the left ear cup. His face is an elongated oval.",
+    "image_filename": "Bram van Dijk_m_25_cau_blue_center_headphones_red.png"
+  },
+  "Beatrice Dupont": {
+    "specs": {
+      "gender": "female",
+      "age": 65,
+      "age_bracket": "senior",
+      "ethnicity": "caucasian",
+      "hair_color": "White",
+      "accessory": "glasses",
+      "primary_color": "blue"
+    },
+    "description": "The person presents as female with a slender and elongated build, featuring a long neck. They have a light peach skin tone. Their hair is white, styled in a voluminous bouffant shape. No facial hair is visible. They wear thin-rimmed oval glasses and small orange oval earrings. Their face is a long oval with a pointed chin, complemented by stylized white eyebrows and prominent cheekbones.",
+    "image_filename": "Beatrice Dupont_f_65_cau_blue_center_glasses_white.png"
+  },
+  "George Bennett": {
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Red",
+      "accessory": "sunglasses",
+      "primary_color": "blue"
+    },
+    "description": "This is a male-presenting stylized character with a fair skin tone and an angular face featuring a prominent jawline. He has short, bright orange hair styled in a voluminous pompadour. He wears round, black-framed sunglasses with blue and pink gradient lenses and small white and orange headphones over his ears.",
+    "image_filename": "George Bennett_m_25_cau_blue_center_sunglasses_red.png"
+  },
+  "Finn O'Sullivan": {
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Red",
+      "accessory": "sunglasses",
+      "primary_color": "blue"
+    },
+    "description": "A stylized male character with an average build and broad shoulders. He has light peachy skin and bright orange hair styled in a tall, swept-up quiff. He wears round, thin-framed sunglasses with light blue lenses. His face is an oval shape, and he has no visible facial hair.",
+    "image_filename": "Finn O'Sullivan_m_25_cau_blue_center_sunglasses_red.png"
+  },
+  "Greta Wagner": {
+    "specs": {
+      "gender": "female",
+      "age": 28,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Blond",
+      "accessory": "headphones",
+      "primary_color": "blue"
+    },
+    "description": "This person has a stylized, slender build with broad, structured shoulders and presents as feminine. They have medium-dark skin. Their light blonde hair is styled in a very large, prominent round high updo, and a blue headband is worn across the forehead. They wear yellow-tinted cat-eye sunglasses and a silver and blue headset with an attached microphone extending towards the mouth. Their face is oval with a slightly pointed chin.",
+    "image_filename": "Greta Wagner_f_28_cau_blue_center_headphones_blond.png"
+  },
+  "Hana Sato": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "asian",
+      "hair_color": "Black",
+      "accessory": "hat",
+      "primary_color": "teal"
+    },
+    "description": "The person has a slender build and presents as female. They have a light peach skin tone. Their hair is fully covered by a blue helmet, which has pink ear covers, green accents, and thin grey wires extending near the neck. Large pink goggles rest on their forehead. They have an oval face shape with a slightly pointed chin, prominent dark, arched eyebrows, and almond-shaped eyes. No facial hair is visible.",
+    "image_filename": "Hana Sato_f_25_asi_teal_center_hat_black.png"
+  },
+  "Hiroshi Kaito": {
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Black",
+      "accessory": "glasses",
+      "primary_color": "orange"
+    },
+    "description": "This is a stylized male character with a robust, broad-shouldered build. He has a light peach skin tone. His dark blue hair is styled short on the sides and swept up into a large, rounded, voluminous shape on top. He wears round, yellow-tinted glasses with thin orange frames, and light blue over-ear headphones with pink inner ear cups. His face is an elongated oval shape with a pronounced jawline.",
+    "image_filename": "Hiroshi Kaito_m_25_cau_orange_center_glasses_black.png"
+  },
+  "Ingrid Fischer": {
+    "specs": {
+      "gender": "female",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Blond",
+      "accessory": "glasses",
+      "primary_color": "blue"
+    },
+    "description": "A highly stylized, feminine figure with a slender neck and prominent, broad shoulders. She has a light skin tone and blonde hair styled in a short, sleek bob, with a longer section extending over her right shoulder. Her face is long with a defined jawline and prominent cheekbones. She wears large",
+    "image_filename": "Ingrid Fischer_f_35_cau_blue_center_glasses_blond.png"
+  },
+  "Isabella Rios": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "purple"
+    },
+    "description": "This is a stylized character with a slender build and broad, padded shoulders, presenting as female. She has light tan skin and dark blue hair styled in a chin-length bob with blunt bangs. Her oval-shaped face features prominent stylized cheekbones and full lips, with no facial hair. She wears a light blue visor with pink lenses pushed back on her head, a wide orange visor covering her eyes and nose bridge, and a blue and pink headset with a short microphone over her ears.",
+    "image_filename": "Isabella Rios_f_25_cau_purple_center_headphones_black.png"
+  },
+  "Jasmine Vance": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "blue"
+    },
+    "description": "This is a stylized character with a robust build and a feminine presentation. The skin tone is a dark reddish-brown. Hair is dark purple, long, and styled in a large, rounded shape that covers the sides of the head and extends behind. The face is oval with full lips and no facial hair. They wear large, white-framed, rainbow-reflective visor-style sunglasses and white and silver over-ear headphones.",
+    "image_filename": "Jasmine Vance_f_25_bla_blue_center_sunglasses_black.png"
+  },
+  "Isla McCormick": {
+    "specs": {
+      "gender": "female",
+      "age": 32,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Red",
+      "accessory": "sunglasses",
+      "primary_color": "teal"
+    },
+    "description": "This person has a stylized, slender build and presents as female. They have light peach skin and bright reddish-orange, voluminous, wavy hair, worn long with two distinct rounded buns on top of the head. No facial hair is present. The person wears light green over-ear headphones and large,",
+    "image_filename": "Isla McCormick_f_32_cau_teal_center_sunglasses_red.png"
+  },
+  "Jaxon Reed": {
+    "specs": {
+      "gender": "male",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "black",
+      "hair_color": "Grey",
+      "accessory": "sunglasses",
+      "primary_color": "blue"
+    },
+    "description": "This is a stylized male character with a robust, broad-shouldered build. He has dark brown skin and light grey hair styled in a structured, rectangular high flat top. His face is an elongated oval with an angular jawline. He wears white-framed, round sunglasses with orange-tinted lenses and teal over-ear headphones with a small microphone extending towards his mouth.",
+    "image_filename": "Jaxon Reed_m_35_bla_blue_center_sunglasses_grey.png"
+  },
+  "Julian Hauer": {
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "pink"
+    },
+    "description": "The person is a stylized male with a lean build and light to medium tan skin. They have dark blue hair, short and neatly swept back and to the side. Their face is long with a defined jawline. They wear orange-tinted sports goggles and a blue and orange over-ear headset, which includes a white microphone boom on the left side. No facial hair is visible.",
+    "image_filename": "Julian Hauer_m_25_his_pink_center_headphones_black.png"
+  },
+  "Kai Rin": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Pink",
+      "accessory": "sunglasses",
+      "primary_color": "blue"
+    },
+    "description": "This character presents as feminine with a sturdy, broad build. They have a warm light peach skin tone and a stylized rectangular face with minimal features. Their hair is styled in a voluminous rounded bob with a large, rounded pompadour on top, displaying a color gradient from bright pink to purple, blue, and green. They wear round dark blue sunglasses with white frames and white on-ear headphones.",
+    "image_filename": "Kai Rin_f_25_cau_blue_center_sunglasses_pink.png"
+  },
+  "Kenji Wu": {
+    "specs": {
+      "gender": "male",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "blue"
+    },
+    "description": "This is a male character with a light peach skin tone and a stout, broad upper body. He has dark blue, short hair styled into a large, rounded pompadour on top and slicked-back, rounded sides. His face is long and somewhat rectangular, featuring a prominent, angular nose and no facial hair. He wears round, wire-rimmed glasses with orange-tinted lenses and a blue headset with a microphone boom on his left side.",
+    "image_filename": "Kenji Wu_m_35_cau_blue_center_sunglasses_black.png"
+  },
+  "Layla Mansour": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Black",
+      "accessory": "glasses",
+      "primary_color": "blue"
+    },
+    "description": "This is a stylized, female-presenting character with a medium build and a fair skin tone. She has long, straight, dark blue hair with blunt bangs across her forehead. Her face is oval-shaped with a soft chin. She wears round glasses with purple frames, featuring an orange-tinted left lens and a purple-tinted right lens. She has no facial hair. A distinctive visible trait is her broad, structured shoulders, each adorned with three horizontal white stripes. She holds a flat, rectangular object with a pink edge in her left hand.",
+    "image_filename": "Layla Mansour_f_25_cau_blue_center_glasses_black.png"
+  },
+  "Leo Mercier": {
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Brown",
+      "accessory": "headphones",
+      "primary_color": "blue"
+    },
+    "description": "The person has a broad-shouldered, solid build and a masculine presentation. They have a light tan skin tone. Their dark brown hair is styled with high volume on top, swept back, and extends to the nape of the neck. The face is rectangular with a broad jaw. They wear white over-ear headphones with a microphone boom extending from the left side, and bright pink visor-style glasses.",
+    "image_filename": "Leo Mercier_m_25_cau_blue_center_headphones_brown.png"
+  },
+  "Malik Al-Rashid": {
+    "specs": {
+      "gender": "male",
+      "age": 60,
+      "age_bracket": "senior",
+      "ethnicity": "black",
+      "hair_color": "White",
+      "accessory": "headphones",
+      "primary_color": "purple"
+    },
+    "description": "This is an adult male figure with a medium build and broad, stylized shoulders. He has medium brown skin. His light grey hair is medium length, styled with volume and swept back. He has a neatly trimmed light grey goatee and mustache. He wears round, thin-framed gold glasses and a purple and white headset with a microphone positioned near his mouth. His face is angular, tapering slightly towards the chin.",
+    "image_filename": "Malik Al-Rashid_m_60_bla_purple_center_headphones_white.png"
+  },
+  "Malik Faye": {
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "glasses",
+      "primary_color": "blue"
+    },
+    "description": "This person has a lean to medium build with broad shoulders and presents as male. They have a medium brown skin tone. Their hair is black, short, and neatly trimmed, with no facial hair visible. They wear large, stylized blue and pink goggles with clear lenses and a blue and pink headset with a small microphone attached to the left side. Their face is oval-shaped, with smooth, slightly angular features.",
+    "image_filename": "Malik Faye_m_25_bla_blue_center_glasses_black.png"
+  },
+  "Mateo Silva": {
+    "specs": {
+      "gender": "male",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Black",
+      "accessory": "glasses",
+      "primary_color": "orange"
+    },
+    "description": "This is a stylized character with a robust, broad-shouldered masculine build. The skin tone is medium to dark brown. They have short, dark black hair styled in a prominent pompadour that sweeps up and forward. A distinct, dark black handlebar mustache covers the upper lip. The face is broad with a strong jawline. They wear large, round gold-framed glasses with lightly tinted orange-yellow lenses, and blue ear-mounted accessories connected by a thin chin strap.",
+    "image_filename": "Mateo Silva_m_35_his_orange_center_glasses_black.png"
+  },
+  "Maya Boateng": {
+    "specs": {
+      "gender": "female",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "blue"
+    },
+    "description": "This is a stylized character with a feminine presentation and a slender build, featuring noticeably broad, rounded shoulders and voluminous upper arms. The character has a medium brown skin tone and dark brown hair styled in a smooth, rounded bob tucked behind the ears. The face is oval-shaped, and large, clear yellow-tinted visor-style glasses are worn.",
+    "image_filename": "Maya Boateng_f_35_his_blue_center_sunglasses_black.png"
+  },
+  "Meiko Tanaka": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Pink",
+      "accessory": "headphones",
+      "primary_color": "blue"
+    },
+    "description": "A tall, slender character with a feminine presentation. They have medium brown skin and bright pink, long straight hair that falls past their shoulders. Their face is oval with a pointed chin. They wear round, yellow-tinted glasses with thin gold frames, blue and gold over-ear headphones with an attached microphone boom, and clear-lensed aviator-style goggles pushed up on their forehead. Their build features broad, stylized shoulders.",
+    "image_filename": "Meiko Tanaka_f_25_his_blue_center_headphones_pink.png"
+  },
+  "Nadia Sahar": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "purple"
+    },
+    "description": "The person presents as female with a medium build. They have a medium-dark brown skin tone and dark brown hair styled in a chin-length bob with a blunt fringe. Their face is oval with a slightly angular jawline, and there is no visible facial hair. Purple aviator-style goggles are worn pushed up onto a matching purple head band. The silhouette features noticeably broad, rounded shoulders from the garment, and the facial features are simplified and stylized.",
+    "image_filename": "Nadia Sahar_f_25_bla_purple_center_sunglasses_black.png"
+  },
+  "Nia Okoro": {
+    "specs": {
+      "gender": "female",
+      "age": 60,
+      "age_bracket": "senior",
+      "ethnicity": "black",
+      "hair_color": "Grey",
+      "accessory": "sunglasses",
+      "primary_color": "blue"
+    },
+    "description": "This person has a regular build and presents as female. They have dark brown skin and light gray hair styled in a voluminous, cloud-like shape that sits high on the head. Their face is oval with a slightly squared jawline, and they have visible smile lines around their eyes and mouth. They wear translucent light blue visor glasses and light blue over-ear headphones with a microphone boom.",
+    "image_filename": "Nia Okoro_f_60_bla_blue_center_sunglasses_grey.png"
+  },
+  "Miriam Haddad": {
+    "specs": {
+      "gender": "female",
+      "age": 38,
+      "age_bracket": "adult",
+      "ethnicity": "black",
+      "hair_color": "Purple",
+      "accessory": "glasses",
+      "primary_color": "blue"
+    },
+    "description": "A stylized person with a feminine presentation and a medium build. They have medium brown skin and dark purple hair, which is short on the sides and styled into a large, voluminous, rounded updo. They wear light peach-colored, cat-eye glasses with orange-tinted lenses",
+    "image_filename": "Miriam Haddad_f_38_bla_blue_center_glasses_purple.png"
+  },
+  "Oliver Schmidt": {
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "blue"
+    },
+    "description": "This is a stylized, male-presenting character with a broad build and light brown skin. He has dark, almost black hair styled into a prominent, large, rounded pompadour on top, with shorter sides. His face is oval-shaped, and he wears blue-framed glasses. He also wears pink and blue headphones that include a small blue microphone boom extending towards his mouth.",
+    "image_filename": "Oliver Schmidt_m_25_cau_blue_center_headphones_black.png"
+  },
+  "Omar Bakir": {
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "blue"
+    },
+    "description": "This is a stylized character presenting as male with a sturdy, broad-shouldered build. The skin tone is a medium tan, and the visible hair is dark brown, short, and slightly wavy, appearing around the ears and neck beneath headgear. The face is long-oval with a prominent nose and a defined jawline. The character wears orange-framed goggles with blue lenses, pushed up onto a blue and orange pilot-style helmet. Integrated into this helmet are blue and orange over-ear headphones, with a thin blue microphone extending from the left side. There is no facial hair.",
+    "image_filename": "Omar Bakir_m_25_his_blue_center_headphones_black.png"
+  },
+  "Rachel Shapiro": {
+    "specs": {
+      "gender": "female",
+      "age": 28,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Red",
+      "accessory": "glasses",
+      "primary_color": "teal"
+    },
+    "description": "A stylized character with a feminine presentation and an exaggerated build, featuring broad shoulders and a cinched waist. She has a medium-tan skin tone and very long, voluminous bright red hair, styled with a side part and a large, flowing silhouette around her head and shoulders. Her face is oval-shaped. She wears light blue over-ear headphones and distinctive hexagonal-shaped glasses with light blue frames and amber-tinted lenses. She is also holding a light blue clipboard.",
+    "image_filename": "Rachel Shapiro_f_28_cau_teal_center_glasses_red.png"
+  },
+  "Samira Nassar": {
+    "specs": {
+      "gender": "female",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "asian",
+      "hair_color": "Purple",
+      "accessory": "glasses",
+      "primary_color": "purple"
+    },
+    "description": "A female-presenting person with a medium build and medium reddish-brown skin tone. They have dark purple, shoulder-length, straight hair styled with a blunt fringe and a blunt bob cut. The person wears round, dark-framed glasses. Their face is oval-shaped, featuring large, stylized eyes and prominent red lips.",
+    "image_filename": "Samira Nassar_f_35_asi_purple_center_glasses_purple.png"
+  },
+  "Sarah Jenkins": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "pink"
+    },
+    "description": "The character presents as female with a stylized and somewhat robust build, featuring very broad, sculpted shoulders and a slender waist. She has a warm, medium brown skin tone and an oval-shaped face. Her hair is dark blue-gray, styled in a very large, voluminous afro that forms two prominent rounded sections around her head. She wears white-framed, hexagonal sunglasses with orange-tinted lenses.",
+    "image_filename": "Sarah Jenkins_f_25_bla_pink_center_sunglasses_black.png"
+  },
+  "Sophie Moreau": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "asian",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "blue"
+    },
+    "description": "The person has a smooth, stylized physical appearance with an athletic build and broad shoulders, presenting as female. They have a medium brown skin tone and straight black hair cut into a chin-length bob with bangs. Their face is an oval shape. They wear pink-tinted, heart-shaped sunglasses with white frames, and light blue over-ear headphones.",
+    "image_filename": "Sophie Moreau_f_25_asi_blue_center_sunglasses_black.png"
+  },
+  "Thalia Papadakis": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Pink",
+      "accessory": "sunglasses",
+      "primary_color": "orange"
+    },
+    "description": "This is a stylized character with a perceived feminine presentation and a light brown skin tone. The character has an exaggerated build with broad, rounded shoulders and a defined waist. The face is oval-shaped, featuring full lips. Bright pink hair is styled into two large, spherical forms on either side of the head. The character wears a yellow helmet with white earpieces and a large, reflective visor that gradients from blue to pink.",
+    "image_filename": "Thalia Papadakis_f_25_his_orange_center_sunglasses_pink.png"
+  },
+  "Yasmin Al-Zahrani": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Pink",
+      "accessory": "glasses",
+      "primary_color": "purple"
+    },
+    "description": "This is a stylized, female-presenting character with a medium build and smooth, rounded features. She has a medium tan skin tone. Her hair is bright pink, styled with straight bangs across the forehead and long strands extending past her shoulders. She wears a purple aviator-style cap with matching purple goggles pushed up onto her forehead. Her face is oval-shaped, featuring large, stylized eyes with dark pupils and defined, arched eyebrows.",
+    "image_filename": "Yasmin Al-Zahrani_f_25_his_purple_center_glasses_pink.png"
+  },
+  "Yuki Chen": {
+    "specs": {
+      "gender": "female",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "blue"
+    },
+    "description": "This is a stylized female character with a slender neck and prominently wide, squared shoulders. She has a medium skin tone and dark purple, shoulder-length hair styled in a side-parted bob. Her face is oval-shaped with full lips and blue eyes. She wears an orange visor covering her eyes and the bridge of her nose, which integrates blue earpieces and a small microphone arm.",
+    "image_filename": "Yuki Chen_f_35_his_blue_center_headphones_black.png"
+  },
+  "image 716": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Purple",
+      "accessory": "headphones",
+      "primary_color": "orange"
+    },
+    "description": "A female-presenting character with a stylized, rounded build has a light peachy-pink skin tone. She has dark purple, shoulder-length hair styled in a straight bob with bangs. Her face is oval-shaped, and she has no facial hair. She wears blue over-ear headphones with a microphone boom and an orange-tinted visor covering her eyes.",
+    "image_filename": "image 716_f_25_cau_orange_center_headphones_purple.png"
+  },
+  "Eleanor Whitlock": {
+    "specs": {
+      "gender": "female",
+      "age": 28,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Pink",
+      "accessory": "headphones",
+      "primary_color": "teal"
+    },
+    "image_filename": "Eleanor Whitlock_f_28_cau_teal_center_headphones_pink.png",
+    "description": "(Description pending - requires Gemini vision analysis)"
+  },
+  "Elena Vance": {
+    "specs": {
+      "gender": "female",
+      "age": 32,
+      "age_bracket": "adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Brown",
+      "accessory": "earrings",
+      "primary_color": "blue"
+    },
+    "image_filename": "Elena Vance_f_32_his_blue_center_earrings_brown.png",
+    "description": "(Description pending - requires Gemini vision analysis)"
+  },
+  "Elena Vargas": {
+    "specs": {
+      "gender": "female",
+      "age": 28,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Purple",
+      "accessory": "sunglasses",
+      "primary_color": "purple"
+    },
+    "image_filename": "Elena Vargas_f_28_his_purple_center_sunglasses_purple.png",
+    "description": "(Description pending - requires Gemini vision analysis)"
+  },
+  "Farah Al-Amin": {
+    "specs": {
+      "gender": "female",
+      "age": 28,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Purple",
+      "accessory": "headphones",
+      "primary_color": "blue"
+    },
+    "image_filename": "Farah Al-Amin_f_28_his_blue_center_headphones_purple.png",
+    "description": "(Description pending - requires Gemini vision analysis)"
+  },
+  "Faris Al-Fayed": {
+    "specs": {
+      "gender": "male",
+      "age": 60,
+      "age_bracket": "senior",
+      "ethnicity": "caucasian",
+      "hair_color": "Grey",
+      "accessory": "headphones",
+      "primary_color": "blue"
+    },
+    "image_filename": "Faris Al-Fayed_m_60_cau_blue_center_headphones_grey.png",
+    "description": "(Description pending - requires Gemini vision analysis)"
+  },
+  "Chloé Traoré": {
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "orange"
+    },
+    "image_filename": "Chloé Traoré_f_25_bla_orange_center_sunglasses_black.png",
+    "description": "(Description pending - requires Gemini vision analysis)"
+  }
+}

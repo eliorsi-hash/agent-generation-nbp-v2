@@ -1,0 +1,754 @@
+{
+  "Abel Tesfaye_m_25_bla_blue_center_headphones_black.png": {
+    "personalized_name": "Abel Tesfaye",
+    "new_filename": "Abel Tesfaye_m_25_bla_blue_center_headphones_black.png",
+    "agent_name": "Abel Tesfaye",
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Abel Tesfaye_m_25_bla_blue_center_headphones_black.png"
+  },
+  "Amara Diop_f_25_his_orange_center_headphones_purple.png": {
+    "personalized_name": "Amara Diop",
+    "new_filename": "Amara Diop_f_25_his_orange_center_headphones_purple.png",
+    "agent_name": "Amara Diop",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Purple",
+      "accessory": "headphones",
+      "primary_color": "orange",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Amara Diop_f_25_his_orange_center_headphones_purple.png"
+  },
+  "Alistair Vaughan_m_65_cau_orange_center_headphones_white.png": {
+    "personalized_name": "Alistair Vaughan",
+    "new_filename": "Alistair Vaughan_m_65_cau_orange_center_headphones_white.png",
+    "agent_name": "Alistair Vaughan",
+    "specs": {
+      "gender": "male",
+      "age": 65,
+      "age_bracket": "senior",
+      "ethnicity": "caucasian",
+      "hair_color": "White",
+      "accessory": "headphones",
+      "primary_color": "orange",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Alistair Vaughan_m_65_cau_orange_center_headphones_white.png"
+  },
+  "Amara Solis_f_25_his_purple_center_headphones_purple.png": {
+    "personalized_name": "Amara Solis",
+    "new_filename": "Amara Solis_f_25_his_purple_center_headphones_purple.png",
+    "agent_name": "Amara Solis",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Purple",
+      "accessory": "headphones",
+      "primary_color": "purple",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Amara Solis_f_25_his_purple_center_headphones_purple.png"
+  },
+  "Andre Banks_m_25_bla_blue_center_sunglasses_black.png": {
+    "personalized_name": "Andre Banks",
+    "new_filename": "Andre Banks_m_25_bla_blue_center_sunglasses_black.png",
+    "agent_name": "Andre Banks",
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Andre Banks_m_25_bla_blue_center_sunglasses_black.png"
+  },
+  "Arthur Mensah_m_40_bla_teal_center_headphones_pink.png": {
+    "personalized_name": "Arthur Mensah",
+    "new_filename": "Arthur Mensah_m_40_bla_teal_center_headphones_pink.png",
+    "agent_name": "Arthur Mensah",
+    "specs": {
+      "gender": "male",
+      "age": 40,
+      "age_bracket": "adult",
+      "ethnicity": "black",
+      "hair_color": "Pink",
+      "accessory": "headphones",
+      "primary_color": "teal",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Arthur Mensah_m_40_bla_teal_center_headphones_pink.png"
+  },
+  "Bram van Dijk_m_25_cau_blue_center_headphones_red.png": {
+    "personalized_name": "Bram van Dijk",
+    "new_filename": "Bram van Dijk_m_25_cau_blue_center_headphones_red.png",
+    "agent_name": "Bram van Dijk",
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Red",
+      "accessory": "headphones",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Bram van Dijk_m_25_cau_blue_center_headphones_red.png"
+  },
+  "Beatrice Dupont_f_65_cau_blue_center_glasses_white.png": {
+    "personalized_name": "Beatrice Dupont",
+    "new_filename": "Beatrice Dupont_f_65_cau_blue_center_glasses_white.png",
+    "agent_name": "Beatrice Dupont",
+    "specs": {
+      "gender": "female",
+      "age": 65,
+      "age_bracket": "senior",
+      "ethnicity": "caucasian",
+      "hair_color": "White",
+      "accessory": "glasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Beatrice Dupont_f_65_cau_blue_center_glasses_white.png"
+  },
+  "George Bennett_m_25_cau_blue_center_sunglasses_red.png": {
+    "personalized_name": "George Bennett",
+    "new_filename": "George Bennett_m_25_cau_blue_center_sunglasses_red.png",
+    "agent_name": "George Bennett",
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Red",
+      "accessory": "sunglasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/George Bennett_m_25_cau_blue_center_sunglasses_red.png"
+  },
+  "Finn O'Sullivan_m_25_cau_blue_center_sunglasses_red.png": {
+    "personalized_name": "Finn O'Sullivan",
+    "new_filename": "Finn O'Sullivan_m_25_cau_blue_center_sunglasses_red.png",
+    "agent_name": "Finn O'Sullivan",
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Red",
+      "accessory": "sunglasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Finn O'Sullivan_m_25_cau_blue_center_sunglasses_red.png"
+  },
+  "Greta Wagner_f_28_cau_blue_center_headphones_blond.png": {
+    "personalized_name": "Greta Wagner",
+    "new_filename": "Greta Wagner_f_28_cau_blue_center_headphones_blond.png",
+    "agent_name": "Greta Wagner",
+    "specs": {
+      "gender": "female",
+      "age": 28,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Blond",
+      "accessory": "headphones",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Greta Wagner_f_28_cau_blue_center_headphones_blond.png"
+  },
+  "Hana Sato_f_25_asi_teal_center_hat_black.png": {
+    "personalized_name": "Hana Sato",
+    "new_filename": "Hana Sato_f_25_asi_teal_center_hat_black.png",
+    "agent_name": "Hana Sato",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "asian",
+      "hair_color": "Black",
+      "accessory": "hat",
+      "primary_color": "teal",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Hana Sato_f_25_asi_teal_center_hat_black.png"
+  },
+  "Hiroshi Kaito_m_25_cau_orange_center_glasses_black.png": {
+    "personalized_name": "Hiroshi Kaito",
+    "new_filename": "Hiroshi Kaito_m_25_cau_orange_center_glasses_black.png",
+    "agent_name": "Hiroshi Kaito",
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Black",
+      "accessory": "glasses",
+      "primary_color": "orange",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Hiroshi Kaito_m_25_cau_orange_center_glasses_black.png"
+  },
+  "Ingrid Fischer_f_35_cau_blue_center_glasses_blond.png": {
+    "personalized_name": "Ingrid Fischer",
+    "new_filename": "Ingrid Fischer_f_35_cau_blue_center_glasses_blond.png",
+    "agent_name": "Ingrid Fischer",
+    "specs": {
+      "gender": "female",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Blond",
+      "accessory": "glasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Ingrid Fischer_f_35_cau_blue_center_glasses_blond.png"
+  },
+  "Isabella Rios_f_25_cau_purple_center_headphones_black.png": {
+    "personalized_name": "Isabella Rios",
+    "new_filename": "Isabella Rios_f_25_cau_purple_center_headphones_black.png",
+    "agent_name": "Isabella Rios",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "purple",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Isabella Rios_f_25_cau_purple_center_headphones_black.png"
+  },
+  "Jasmine Vance_f_25_bla_blue_center_sunglasses_black.png": {
+    "personalized_name": "Jasmine Vance",
+    "new_filename": "Jasmine Vance_f_25_bla_blue_center_sunglasses_black.png",
+    "agent_name": "Jasmine Vance",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Jasmine Vance_f_25_bla_blue_center_sunglasses_black.png"
+  },
+  "Isla McCormick_f_32_cau_teal_center_sunglasses_red.png": {
+    "personalized_name": "Isla McCormick",
+    "new_filename": "Isla McCormick_f_32_cau_teal_center_sunglasses_red.png",
+    "agent_name": "Isla McCormick",
+    "specs": {
+      "gender": "female",
+      "age": 32,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Red",
+      "accessory": "sunglasses",
+      "primary_color": "teal",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Isla McCormick_f_32_cau_teal_center_sunglasses_red.png"
+  },
+  "Jaxon Reed_m_35_bla_blue_center_sunglasses_grey.png": {
+    "personalized_name": "Jaxon Reed",
+    "new_filename": "Jaxon Reed_m_35_bla_blue_center_sunglasses_grey.png",
+    "agent_name": "Jaxon Reed",
+    "specs": {
+      "gender": "male",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "black",
+      "hair_color": "Grey",
+      "accessory": "sunglasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Jaxon Reed_m_35_bla_blue_center_sunglasses_grey.png"
+  },
+  "Julian Hauer_m_25_his_pink_center_headphones_black.png": {
+    "personalized_name": "Julian Hauer",
+    "new_filename": "Julian Hauer_m_25_his_pink_center_headphones_black.png",
+    "agent_name": "Julian Hauer",
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "pink",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Julian Hauer_m_25_his_pink_center_headphones_black.png"
+  },
+  "Kai Rin_f_25_cau_blue_center_sunglasses_pink.png": {
+    "personalized_name": "Kai Rin",
+    "new_filename": "Kai Rin_f_25_cau_blue_center_sunglasses_pink.png",
+    "agent_name": "Kai Rin",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Pink",
+      "accessory": "sunglasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Kai Rin_f_25_cau_blue_center_sunglasses_pink.png"
+  },
+  "Kenji Wu_m_35_cau_blue_center_sunglasses_black.png": {
+    "personalized_name": "Kenji Wu",
+    "new_filename": "Kenji Wu_m_35_cau_blue_center_sunglasses_black.png",
+    "agent_name": "Kenji Wu",
+    "specs": {
+      "gender": "male",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Kenji Wu_m_35_cau_blue_center_sunglasses_black.png"
+  },
+  "Layla Mansour_f_25_cau_blue_center_glasses_black.png": {
+    "personalized_name": "Layla Mansour",
+    "new_filename": "Layla Mansour_f_25_cau_blue_center_glasses_black.png",
+    "agent_name": "Layla Mansour",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Black",
+      "accessory": "glasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Layla Mansour_f_25_cau_blue_center_glasses_black.png"
+  },
+  "Leo Mercier_m_25_cau_blue_center_headphones_brown.png": {
+    "personalized_name": "Leo Mercier",
+    "new_filename": "Leo Mercier_m_25_cau_blue_center_headphones_brown.png",
+    "agent_name": "Leo Mercier",
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Brown",
+      "accessory": "headphones",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Leo Mercier_m_25_cau_blue_center_headphones_brown.png"
+  },
+  "Malik Al-Rashid_m_60_bla_purple_center_headphones_white.png": {
+    "personalized_name": "Malik Al-Rashid",
+    "new_filename": "Malik Al-Rashid_m_60_bla_purple_center_headphones_white.png",
+    "agent_name": "Malik Al-Rashid",
+    "specs": {
+      "gender": "male",
+      "age": 60,
+      "age_bracket": "senior",
+      "ethnicity": "black",
+      "hair_color": "White",
+      "accessory": "headphones",
+      "primary_color": "purple",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Malik Al-Rashid_m_60_bla_purple_center_headphones_white.png"
+  },
+  "Malik Faye_m_25_bla_blue_center_glasses_black.png": {
+    "personalized_name": "Malik Faye",
+    "new_filename": "Malik Faye_m_25_bla_blue_center_glasses_black.png",
+    "agent_name": "Malik Faye",
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "glasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Malik Faye_m_25_bla_blue_center_glasses_black.png"
+  },
+  "Mateo Silva_m_35_his_orange_center_glasses_black.png": {
+    "personalized_name": "Mateo Silva",
+    "new_filename": "Mateo Silva_m_35_his_orange_center_glasses_black.png",
+    "agent_name": "Mateo Silva",
+    "specs": {
+      "gender": "male",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Black",
+      "accessory": "glasses",
+      "primary_color": "orange",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Mateo Silva_m_35_his_orange_center_glasses_black.png"
+  },
+  "Maya Boateng_f_35_his_blue_center_sunglasses_black.png": {
+    "personalized_name": "Maya Boateng",
+    "new_filename": "Maya Boateng_f_35_his_blue_center_sunglasses_black.png",
+    "agent_name": "Maya Boateng",
+    "specs": {
+      "gender": "female",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Maya Boateng_f_35_his_blue_center_sunglasses_black.png"
+  },
+  "Meiko Tanaka_f_25_his_blue_center_headphones_pink.png": {
+    "personalized_name": "Meiko Tanaka",
+    "new_filename": "Meiko Tanaka_f_25_his_blue_center_headphones_pink.png",
+    "agent_name": "Meiko Tanaka",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Pink",
+      "accessory": "headphones",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Meiko Tanaka_f_25_his_blue_center_headphones_pink.png"
+  },
+  "Nadia Sahar_f_25_bla_purple_center_sunglasses_black.png": {
+    "personalized_name": "Nadia Sahar",
+    "new_filename": "Nadia Sahar_f_25_bla_purple_center_sunglasses_black.png",
+    "agent_name": "Nadia Sahar",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "purple",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Nadia Sahar_f_25_bla_purple_center_sunglasses_black.png"
+  },
+  "Nia Okoro_f_60_bla_blue_center_sunglasses_grey.png": {
+    "personalized_name": "Nia Okoro",
+    "new_filename": "Nia Okoro_f_60_bla_blue_center_sunglasses_grey.png",
+    "agent_name": "Nia Okoro",
+    "specs": {
+      "gender": "female",
+      "age": 60,
+      "age_bracket": "senior",
+      "ethnicity": "black",
+      "hair_color": "Grey",
+      "accessory": "sunglasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Nia Okoro_f_60_bla_blue_center_sunglasses_grey.png"
+  },
+  "Miriam Haddad_f_38_bla_blue_center_glasses_purple.png": {
+    "personalized_name": "Miriam Haddad",
+    "new_filename": "Miriam Haddad_f_38_bla_blue_center_glasses_purple.png",
+    "agent_name": "Miriam Haddad",
+    "specs": {
+      "gender": "female",
+      "age": 38,
+      "age_bracket": "adult",
+      "ethnicity": "black",
+      "hair_color": "Purple",
+      "accessory": "glasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Miriam Haddad_f_38_bla_blue_center_glasses_purple.png"
+  },
+  "Oliver Schmidt_m_25_cau_blue_center_headphones_black.png": {
+    "personalized_name": "Oliver Schmidt",
+    "new_filename": "Oliver Schmidt_m_25_cau_blue_center_headphones_black.png",
+    "agent_name": "Oliver Schmidt",
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Oliver Schmidt_m_25_cau_blue_center_headphones_black.png"
+  },
+  "Omar Bakir_m_25_his_blue_center_headphones_black.png": {
+    "personalized_name": "Omar Bakir",
+    "new_filename": "Omar Bakir_m_25_his_blue_center_headphones_black.png",
+    "agent_name": "Omar Bakir",
+    "specs": {
+      "gender": "male",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Omar Bakir_m_25_his_blue_center_headphones_black.png"
+  },
+  "Rachel Shapiro_f_28_cau_teal_center_glasses_red.png": {
+    "personalized_name": "Rachel Shapiro",
+    "new_filename": "Rachel Shapiro_f_28_cau_teal_center_glasses_red.png",
+    "agent_name": "Rachel Shapiro",
+    "specs": {
+      "gender": "female",
+      "age": 28,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Red",
+      "accessory": "glasses",
+      "primary_color": "teal",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Rachel Shapiro_f_28_cau_teal_center_glasses_red.png"
+  },
+  "Samira Nassar_f_35_asi_purple_center_glasses_purple.png": {
+    "personalized_name": "Samira Nassar",
+    "new_filename": "Samira Nassar_f_35_asi_purple_center_glasses_purple.png",
+    "agent_name": "Samira Nassar",
+    "specs": {
+      "gender": "female",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "asian",
+      "hair_color": "Purple",
+      "accessory": "glasses",
+      "primary_color": "purple",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Samira Nassar_f_35_asi_purple_center_glasses_purple.png"
+  },
+  "Sarah Jenkins_f_25_bla_pink_center_sunglasses_black.png": {
+    "personalized_name": "Sarah Jenkins",
+    "new_filename": "Sarah Jenkins_f_25_bla_pink_center_sunglasses_black.png",
+    "agent_name": "Sarah Jenkins",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "pink",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Sarah Jenkins_f_25_bla_pink_center_sunglasses_black.png"
+  },
+  "Sophie Moreau_f_25_asi_blue_center_sunglasses_black.png": {
+    "personalized_name": "Sophie Moreau",
+    "new_filename": "Sophie Moreau_f_25_asi_blue_center_sunglasses_black.png",
+    "agent_name": "Sophie Moreau",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "asian",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Sophie Moreau_f_25_asi_blue_center_sunglasses_black.png"
+  },
+  "Thalia Papadakis_f_25_his_orange_center_sunglasses_pink.png": {
+    "personalized_name": "Thalia Papadakis",
+    "new_filename": "Thalia Papadakis_f_25_his_orange_center_sunglasses_pink.png",
+    "agent_name": "Thalia Papadakis",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Pink",
+      "accessory": "sunglasses",
+      "primary_color": "orange",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Thalia Papadakis_f_25_his_orange_center_sunglasses_pink.png"
+  },
+  "Yasmin Al-Zahrani_f_25_his_purple_center_glasses_pink.png": {
+    "personalized_name": "Yasmin Al-Zahrani",
+    "new_filename": "Yasmin Al-Zahrani_f_25_his_purple_center_glasses_pink.png",
+    "agent_name": "Yasmin Al-Zahrani",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Pink",
+      "accessory": "glasses",
+      "primary_color": "purple",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Yasmin Al-Zahrani_f_25_his_purple_center_glasses_pink.png"
+  },
+  "Yuki Chen_f_35_his_blue_center_headphones_black.png": {
+    "personalized_name": "Yuki Chen",
+    "new_filename": "Yuki Chen_f_35_his_blue_center_headphones_black.png",
+    "agent_name": "Yuki Chen",
+    "specs": {
+      "gender": "female",
+      "age": 35,
+      "age_bracket": "adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Black",
+      "accessory": "headphones",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Yuki Chen_f_35_his_blue_center_headphones_black.png"
+  },
+  "image 716_f_25_cau_orange_center_headphones_purple.png": {
+    "personalized_name": "image 716",
+    "new_filename": "image 716_f_25_cau_orange_center_headphones_purple.png",
+    "agent_name": "image 716",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Purple",
+      "accessory": "headphones",
+      "primary_color": "orange",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/image 716_f_25_cau_orange_center_headphones_purple.png"
+  },
+  "Eleanor Whitlock_f_28_cau_teal_center_headphones_pink.png": {
+    "personalized_name": "Eleanor Whitlock",
+    "new_filename": "Eleanor Whitlock_f_28_cau_teal_center_headphones_pink.png",
+    "agent_name": "Eleanor Whitlock",
+    "specs": {
+      "gender": "female",
+      "age": 28,
+      "age_bracket": "young_adult",
+      "ethnicity": "caucasian",
+      "hair_color": "Pink",
+      "accessory": "headphones",
+      "primary_color": "teal",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Eleanor Whitlock_f_28_cau_teal_center_headphones_pink.png"
+  },
+  "Elena Vance_f_32_his_blue_center_earrings_brown.png": {
+    "personalized_name": "Elena Vance",
+    "new_filename": "Elena Vance_f_32_his_blue_center_earrings_brown.png",
+    "agent_name": "Elena Vance",
+    "specs": {
+      "gender": "female",
+      "age": 32,
+      "age_bracket": "adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Brown",
+      "accessory": "earrings",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Elena Vance_f_32_his_blue_center_earrings_brown.png"
+  },
+  "Elena Vargas_f_28_his_purple_center_sunglasses_purple.png": {
+    "personalized_name": "Elena Vargas",
+    "new_filename": "Elena Vargas_f_28_his_purple_center_sunglasses_purple.png",
+    "agent_name": "Elena Vargas",
+    "specs": {
+      "gender": "female",
+      "age": 28,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Purple",
+      "accessory": "sunglasses",
+      "primary_color": "purple",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Elena Vargas_f_28_his_purple_center_sunglasses_purple.png"
+  },
+  "Farah Al-Amin_f_28_his_blue_center_headphones_purple.png": {
+    "personalized_name": "Farah Al-Amin",
+    "new_filename": "Farah Al-Amin_f_28_his_blue_center_headphones_purple.png",
+    "agent_name": "Farah Al-Amin",
+    "specs": {
+      "gender": "female",
+      "age": 28,
+      "age_bracket": "young_adult",
+      "ethnicity": "hispanic",
+      "hair_color": "Purple",
+      "accessory": "headphones",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Farah Al-Amin_f_28_his_blue_center_headphones_purple.png"
+  },
+  "Faris Al-Fayed_m_60_cau_blue_center_headphones_grey.png": {
+    "personalized_name": "Faris Al-Fayed",
+    "new_filename": "Faris Al-Fayed_m_60_cau_blue_center_headphones_grey.png",
+    "agent_name": "Faris Al-Fayed",
+    "specs": {
+      "gender": "male",
+      "age": 60,
+      "age_bracket": "senior",
+      "ethnicity": "caucasian",
+      "hair_color": "Grey",
+      "accessory": "headphones",
+      "primary_color": "blue",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Faris Al-Fayed_m_60_cau_blue_center_headphones_grey.png"
+  },
+  "Chloé Traoré_f_25_bla_orange_center_sunglasses_black.png": {
+    "personalized_name": "Chloé Traoré",
+    "new_filename": "Chloé Traoré_f_25_bla_orange_center_sunglasses_black.png",
+    "agent_name": "Chloé Traoré",
+    "specs": {
+      "gender": "female",
+      "age": 25,
+      "age_bracket": "young_adult",
+      "ethnicity": "black",
+      "hair_color": "Black",
+      "accessory": "sunglasses",
+      "primary_color": "orange",
+      "gaze": "center"
+    },
+    "url": "https://raw.githubusercontent.com/eliorsi-hash/agent-generation-nbp-v2/main/images/Chloé Traoré_f_25_bla_orange_center_sunglasses_black.png"
+  }
+}
